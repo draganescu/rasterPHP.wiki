@@ -1,0 +1,1 @@
+This is a set of recommendations for writing apps based on Raster
